@@ -16,7 +16,7 @@ pageRef = "/team"
 weight = 3
 
 [[main]]
-name = "Translations"
+name = "Translations \u2197\uFE0E"
 url = "https://chinacomx.github.io/translations/"
 identifier = "TT5ckV8Our"
 weight = 4
